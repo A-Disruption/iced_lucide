@@ -509,6 +509,7 @@ beach-off	f0b7
 bed	eb5c
 bed-flat	fca1
 bed-off	f100
+bed-pin	1040a
 beer	efa1
 beer-off	f101
 bell	ea35
@@ -543,6 +544,7 @@ beta	f544
 bible	efc4
 bike	ea36
 bike-off	f0b8
+bike-pin	10409
 binary	ee08
 binary-off	f3c5
 binary-tree	f5d4
@@ -614,6 +616,12 @@ books	eff2
 books-off	f0be
 boom	fdbe
 border-all	ea3b
+border-all-open-bottom	1057d
+border-all-open-left	1057c
+border-all-open-right	1057b
+border-all-open-top	1057a
+border-all-split-horizontal	10579
+border-all-split-vertical	10578
 border-bottom	ea3c
 border-bottom-plus	fdbd
 border-corner-ios	fd98
@@ -674,7 +682,9 @@ box-multiple-9	ee16
 box-off	f102
 box-padding	ee18
 box-seam	eaff
+box-shapes	10577
 braces	ebcc
+braces-if	1056b
 braces-off	f0bf
 brackets	ebcd
 brackets-angle	fcb2
@@ -685,6 +695,8 @@ brackets-contain-start	f1e4
 brackets-off	f0c0
 braille	f545
 brain	f59f
+brain-ai	1041a
+brain-circuit	10419
 brand-4chan	f494
 brand-abstract	f495
 brand-adobe	f0dc
@@ -710,6 +722,7 @@ brand-among-us	f205
 brand-android	ec16
 brand-angular	ef6b
 brand-ansible	fa70
+brand-anthropic	1056a
 brand-ao3	f5e8
 brand-appgallery	f231
 brand-apple	ec17
@@ -754,10 +767,12 @@ brand-cashapp	f391
 brand-chrome	ec18
 brand-cinema-4d	fa71
 brand-citymapper	f5fc
+brand-claude	10569
 brand-cloudflare	fa4e
 brand-codecov	f329
 brand-codepen	ec6f
 brand-codesandbox	ed6a
+brand-cohere	10568
 brand-cohost	f5d5
 brand-coinbase	f209
 brand-comedy-central	f217
@@ -777,6 +792,7 @@ brand-databricks	fc41
 brand-days-counter	f4d2
 brand-dcos	f32a
 brand-debian	ef57
+brand-deepseek	10567
 brand-deezer	f78b
 brand-deliveroo	f4d3
 brand-deno	f24f
@@ -832,6 +848,7 @@ brand-google-analytics	edcb
 brand-google-big-query	f612
 brand-google-drive	ec1e
 brand-google-fit	f297
+brand-google-gemini	10566
 brand-google-home	f601
 brand-google-maps	fa4f
 brand-google-one	f232
@@ -842,6 +859,7 @@ brand-grammarly	f32b
 brand-graphql	f32c
 brand-gravatar	edcc
 brand-grindr	f20d
+brand-grok	10565
 brand-guardian	f4fb
 brand-gumroad	f5d6
 brand-hackerrank	ff23
@@ -850,6 +868,7 @@ brand-headlessui	f32d
 brand-hexo	fa50
 brand-hipchat	edcd
 brand-html5	ed6c
+brand-hugging-face	10564
 brand-inertia	f34a
 brand-infakt	1020a
 brand-instagram	ec20
@@ -886,6 +905,7 @@ brand-mercedes	f072
 brand-messenger	ec71
 brand-meta	efb0
 brand-metabrainz	ff12
+brand-midjourney	10563
 brand-minecraft	faef
 brand-miniprogram	f602
 brand-misskey	102d5
@@ -939,6 +959,7 @@ brand-pushbullet	f330
 brand-pushover	f20e
 brand-python	ed01
 brand-qq	f606
+brand-qwen	10562
 brand-radix-ui	f790
 brand-react	f34c
 brand-react-native	ef73
@@ -969,6 +990,7 @@ brand-soundcloud	ed6e
 brand-spacehey	f4fc
 brand-speedtest	fa77
 brand-spotify	ed03
+brand-stability-ai	10561
 brand-stackoverflow	ef58
 brand-stackshare	f607
 brand-steam	ed6f
@@ -1071,6 +1093,7 @@ bread-off	f3cb
 briefcase	ea46
 briefcase-2	fb03
 briefcase-off	f3cc
+briefcase-pin	10408
 brightness	eb7f
 brightness-2	ee19
 brightness-auto	fd99
@@ -1129,8 +1152,10 @@ building-exclamation	103da
 building-factory	ee1c
 building-factory-2	f082
 building-fortress	ed89
+building-garage	10576
 building-heart	103d9
 building-hospital	ea4d
+building-hospital-pin	10407
 building-lighthouse	ed8a
 building-minus	10061
 building-monument	ed26
@@ -1147,6 +1172,7 @@ building-skyscraper	ec39
 building-stadium	f641
 building-star	103d3
 building-store	ea4e
+building-store-pin	10406
 building-tunnel	f5a6
 building-up	103d2
 building-warehouse	ebe3
@@ -1159,6 +1185,7 @@ bulldozer	ee1d
 burger	fcb4
 bus	ebe4
 bus-off	f3ce
+bus-pin	10405
 bus-stop	f2d4
 businessplan	ee1e
 butterfly	efd9
@@ -1264,6 +1291,7 @@ car-garage	fc77
 car-lifter	1024f
 car-off	f0c7
 car-off-road	10230
+car-pin	10404
 car-suspension	1022f
 car-suv	fc8b
 car-turbine	f4fd
@@ -1380,6 +1408,7 @@ chart-dots	ee2f
 chart-dots-2	f097
 chart-dots-3	f098
 chart-funnel	fef5
+chart-gantt	10418
 chart-grid-dots	f4c2
 chart-histogram	f65c
 chart-infographic	ee30
@@ -1602,6 +1631,7 @@ circle-stop	102bc
 circle-triangle	f011
 circle-x	ea6a
 circles	ece5
+circles-dots	10560
 circles-relation	f4c3
 circuit-ammeter	f271
 circuit-battery	f272
@@ -1619,6 +1649,7 @@ circuit-inductor	f27d
 circuit-motor	f27e
 circuit-pushbutton	f27f
 circuit-resistor	f280
+circuit-resistor-iec	1055f
 circuit-switch-closed	f281
 circuit-switch-open	f282
 circuit-voltmeter	f283
@@ -1743,6 +1774,7 @@ code-variable-plus	100ac
 codeblock	101f4
 coffee	ef0e
 coffee-off	f106
+coffee-pin	10403
 coffin	f579
 coin	eb82
 coin-bitcoin	f2be
@@ -1767,7 +1799,9 @@ columns	eb83
 columns-1	f6d4
 columns-2	f6d5
 columns-3	f6d6
+columns-balanced	10417
 columns-off	f0d4
+columns-unbalanced	10416
 comet	ec76
 command	ea78
 command-off	f3d7
@@ -2288,6 +2322,7 @@ download-off	f11c
 drag-drop	eb89
 drag-drop-2	eb88
 dragon	10272
+drawbar-trailer	10415
 drone	ed79
 drone-off	ee7e
 drop-circle	efde
@@ -2664,6 +2699,7 @@ fold-down	ed54
 fold-up	ed55
 folder	eaad
 folder-ai	102b1
+folder-arrow-right	10414
 folder-bolt	f90c
 folder-cancel	f90d
 folder-check	f90e
@@ -2724,8 +2760,10 @@ garden-cart	f23e
 garden-cart-off	f3f1
 gas-station	ec7d
 gas-station-off	f137
+gas-station-pin	10402
 gauge	eab1
 gauge-off	f138
+gaussian-distribution	10575
 gavel	ef90
 gender-agender	f0e1
 gender-androgyne	f0e2
@@ -2755,6 +2793,7 @@ gif	f257
 gift	eb68
 gift-card	f3aa
 gift-off	f3f3
+gift-open	1055e
 git-branch	eab2
 git-branch-check	102af
 git-branch-deleted	f57d
@@ -2995,6 +3034,7 @@ home-lock	10204
 home-minus	f33d
 home-move	f33e
 home-off	f145
+home-pin	10401
 home-plus	f33f
 home-question	f340
 home-ribbon	f355
@@ -3852,6 +3892,7 @@ number-1	edf1
 number-1-small	fce2
 number-10	1005e
 number-10-small	fce3
+number-100-dots	1055d
 number-100-small	10005
 number-11	1005d
 number-11-small	fce4
@@ -3993,6 +4034,7 @@ package	eaff
 package-export	f07a
 package-import	f07b
 package-off	f16c
+package-pin	10400
 packages	f2c9
 pacman	eebc
 page-break	ec81
@@ -4015,6 +4057,7 @@ parking	eb03
 parking-circle	fd5a
 parking-meter	10227
 parking-off	f172
+parking-pin	103ff
 password	f4ca
 password-fingerprint	fc7b
 password-mobile-phone	fc7c
@@ -4102,6 +4145,7 @@ phone-incoming	eb06
 phone-off	ecf5
 phone-outgoing	eb07
 phone-pause	eb08
+phone-pin	103fe
 phone-plus	ec06
 phone-ringing	ff9c
 phone-spark	ffb1
@@ -4118,6 +4162,7 @@ photo-circle-minus	fc62
 photo-circle-plus	fc63
 photo-code	f991
 photo-cog	f992
+photo-compare	10413
 photo-dollar	f993
 photo-down	f35f
 photo-edit	f360
@@ -4168,6 +4213,7 @@ pills	ef66
 pin	ec9c
 pin-end	fd5b
 pin-invoke	fd5c
+pin-off	10574
 ping-pong	f38d
 pinned	ed60
 pinned-off	ed5f
@@ -4180,6 +4226,7 @@ plane-arrival	eb99
 plane-departure	eb9a
 plane-inflight	ef98
 plane-off	f17a
+plane-pin	103fd
 plane-tilt	f1ed
 planet	ec08
 planet-off	f17b
@@ -4421,6 +4468,7 @@ road-sign	ecdd
 robot	f00b
 robot-face	fcbe
 robot-off	f192
+robot-user	10573
 rocket	ec45
 rocket-off	f193
 rocking-chair	1028a
@@ -4450,6 +4498,7 @@ rotate-3d	f020
 rotate-clockwise	eb15
 rotate-clockwise-2	ebb5
 rotate-dot	efe5
+rotate-key	1055c
 rotate-rectangle	ec15
 roulette	1025e
 route	eb17
@@ -4460,6 +4509,7 @@ route-off	f194
 route-scan	fcbf
 route-square	fcac
 route-square-2	fcab
+route-text	10572
 route-x	fcae
 route-x-2	fcad
 router	eb18
@@ -4510,6 +4560,7 @@ schema-off	f426
 school	ecf7
 school-bell	f64a
 school-off	f19a
+school-pin	103fc
 scissors	eb1b
 scissors-off	f19b
 scooter	ec6c
@@ -4542,6 +4593,7 @@ segway	10221
 select	ec9e
 select-all	f9f7
 selector	eb1d
+semi-trailer	10412
 send	eb1e
 send-2	fd5d
 send-off	f429
@@ -4722,6 +4774,7 @@ snail	102c9
 snowboarding	fd4f
 snowflake	ec0b
 snowflake-off	f1a8
+snowflake-sun	10411
 snowman	f26d
 soccer-field	ed92
 social	ebec
@@ -4739,6 +4792,7 @@ sort-ascending	eb26
 sort-ascending-2	eee2
 sort-ascending-letters	ef18
 sort-ascending-numbers	ef19
+sort-ascending-off	10410
 sort-ascending-shapes	fd94
 sort-ascending-small-big	fd95
 sort-deacending-small-big	fd96
@@ -4746,8 +4800,10 @@ sort-descending	eb27
 sort-descending-2	eee3
 sort-descending-letters	ef1a
 sort-descending-numbers	ef1b
+sort-descending-off	1040f
 sort-descending-shapes	fd97
 sort-descending-small-big	fd96
+sort-off	1040e
 sort-z-a	f550
 sos	f24a
 soup	ef2e
@@ -4805,6 +4861,10 @@ square-chevrons-down	f64b
 square-chevrons-left	f64c
 square-chevrons-right	f64d
 square-chevrons-up	f64e
+square-corner-bottom-left	10571
+square-corner-bottom-right	10570
+square-corner-top-left	1056f
+square-corner-top-right	1056e
 square-dashed	100bb
 square-dashed-top-solid	102b6
 square-dashed-x	102b5
@@ -4987,6 +5047,7 @@ subtitles-off	101a2
 sum	eb73
 sum-off	f1ab
 sun	eb30
+sun-arrow-up	1055b
 sun-electricity	fcc2
 sun-high	f236
 sun-low	f237
@@ -5102,6 +5163,7 @@ template	eb39
 template-off	f1b0
 tent	eefb
 tent-off	f435
+tent-pin	103fb
 terminal	ebdc
 terminal-2	ebef
 test-pipe	eb3a
@@ -5114,6 +5176,7 @@ text-decrease	f202
 text-direction-ltr	eefc
 text-direction-rtl	eefd
 text-grammar	fd6d
+text-height	1040d
 text-increase	f203
 text-orientation	f2a4
 text-outline	1026f
@@ -5129,6 +5192,7 @@ text-scan-2	fcc3
 text-scan-ai	10257
 text-size	f2b1
 text-spellcheck	f2a6
+text-width	1040c
 text-wrap	ebdd
 text-wrap-column	feb2
 text-wrap-disabled	eca7
@@ -5180,6 +5244,7 @@ tools	ebca
 tools-kitchen	ed64
 tools-kitchen-2	eeff
 tools-kitchen-2-off	f1b5
+tools-kitchen-2-pin	103fa
 tools-kitchen-3	fd2b
 tools-kitchen-off	f1b6
 tools-off	f1b7
@@ -5256,6 +5321,7 @@ triangle-plus	fc9d
 triangle-plus-2	fc9c
 triangle-square-circle	ece8
 triangles	f0a5
+triangular-distribution	1056d
 trident	ecc5
 trolley	f4cc
 trophy	eb45
@@ -5263,6 +5329,7 @@ trophy-off	f438
 trowel	f368
 truck	ebc4
 truck-delivery	ec4b
+truck-delivery-pin	103f9
 truck-loading	f1da
 truck-off	ef03
 truck-return	ec4c
@@ -5284,6 +5351,7 @@ umbrella-off	f1bb
 underline	eba2
 underline-off	10269
 unicycle	10244
+uniform-distribution	1056c
 universe	fcc4
 unlink	eb46
 upload	eb47
@@ -5344,6 +5412,7 @@ users-share	102fd
 users-star	102fc
 users-up	102fb
 users-x	102fa
+utility-trailer	1040b
 uv-index	f3b2
 ux-circle	f369
 vaccine	ef04
@@ -5369,6 +5438,7 @@ venus	ec86
 versions	ed52
 versions-off	f1c0
 video	ed22
+video-conference	1055a
 video-minus	ed1f
 video-off	ed20
 video-plus	ed21

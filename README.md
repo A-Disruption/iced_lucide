@@ -20,7 +20,7 @@ it asks for.
 
 | Feature | Set | Identifier(s) | Icons | License |
 |---|---|---|---:|---|
-| `lucide` *(default)* | [Lucide](https://lucide.dev/icons) | `lucide` | 2403 | ISC |
+| `lucide` *(default)* | [Lucide](https://lucide.dev/icons) | `lucide` | 2506 | ISC |
 | `bootstrap` | [Bootstrap Icons](https://icons.getbootstrap.com) | `bootstrap` | 2078 | MIT |
 | `codicon` | [VS Code Codicons](https://microsoft.github.io/vscode-codicons/dist/codicon.html) | `codicon` | 746 | CC-BY-4.0 |
 | `devicon` | [Devicon](https://devicon.dev) | `devicon` | 1680 | MIT |
@@ -31,9 +31,9 @@ it asks for.
 | `material_symbols` | [Material Symbols](https://fonts.google.com/icons) | `material-symbols` | 4304 | Apache-2.0 |
 | `material_design_icons` | [Material Design Icons](https://pictogrammers.com/library/mdi/) | `material-design-icons` | 7447 | Apache-2.0 |
 | `phosphor` | [Phosphor](https://phosphoricons.com) | `phosphor` | 1530 | MIT |
-| `tabler` | [Tabler Icons](https://tabler.io/icons) | `tabler` | 5555 | MIT |
-| `fluent` | [Fluent System Icons](https://github.com/microsoft/fluentui-system-icons) | `fluent` | 9832 | MIT |
-| `simple_icons` | [Simple Icons](https://simpleicons.org) | `simple-icons` | 3472 | CC0-1.0 |
+| `tabler` | [Tabler Icons](https://tabler.io/icons) | `tabler` | 5625 | MIT |
+| `fluent` | [Fluent System Icons](https://github.com/microsoft/fluentui-system-icons) | `fluent` | 9962 | MIT |
+| `simple_icons` | [Simple Icons](https://simpleicons.org) | `simple-icons` | 3477 | CC0-1.0 |
 | `boxicons` | [Boxicons](https://boxicons.com) | `boxicons` | 1634 | MIT |
 
 ### Extra weights and styles
@@ -46,8 +46,8 @@ face, and you download only the weights you actually use.
 |---|---|---:|
 | `material_symbols_styles` | `material-symbols-rounded`, `material-symbols-sharp` | 8608 |
 | `phosphor_weights` | `phosphor-thin`, `-light`, `-bold`, `-fill`, `-duotone` | 7632 |
-| `tabler_filled` | `tabler-filled` | 1057 |
-| `fluent_filled` | `fluent-filled` | 9955 |
+| `tabler_filled` | `tabler-filled` | 1376 |
+| `fluent_filled` | `fluent-filled` | 10085 |
 
 These are separate *families*, not weights on an existing one:
 
