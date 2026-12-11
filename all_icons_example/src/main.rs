@@ -44,8 +44,8 @@ impl Example {
                     container(text(icon.name))
                         .style(container::bordered_box)
                         .padding(5),
-                    tooltip::Position::Top,
                 )
+                .position(tooltip::Position::Top)
                 .boxed()
             })
             .collect();

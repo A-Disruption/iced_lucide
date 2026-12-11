@@ -693,8 +693,8 @@ impl Picker {
                     container(text(format!("{}  ·  {}", found.name, found.family)).size(12))
                         .style(container::bordered_box)
                         .padding(5),
-                    tooltip::Position::Top,
                 )
+                .position(tooltip::Position::Top)
                 .boxed()
             })
             .collect();
@@ -851,8 +851,8 @@ impl Picker {
             container(text("Copy all").size(12))
                 .style(container::bordered_box)
                 .padding(5),
-            tooltip::Position::Left,
-        );
+        )
+        .position(tooltip::Position::Left);
 
         column![
             text("Use these in your project").size(14),
